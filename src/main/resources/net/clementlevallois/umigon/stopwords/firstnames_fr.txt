@@ -26,6 +26,7 @@ angèle
 anne
 annette
 anselme
+anthony
 antoine
 antoinette
 apollinaire
@@ -39,6 +40,7 @@ armelle
 arnaud
 arnaude
 aude
+audrey
 auguste
 augustin
 aurelien
@@ -67,6 +69,7 @@ béatrice
 bénédicte
 camille
 carole
+catherine
 cerise
 cesaire
 chanté
@@ -99,14 +102,11 @@ céline
 damien
 daniel
 danièle
+david
 delphine
 didier
-dieudonné
-dieudonnée
-diodore
 dominique
 donatien
-donatienne
 doriane
 dorothée
 désiré
@@ -145,6 +145,7 @@ florentin
 florette
 florianne
 franck
+francois
 françois
 françoise
 frédéric
@@ -196,6 +197,7 @@ inès
 irène
 iréné
 irénée
+isabelle
 jacinthe
 jacques
 jean
@@ -204,6 +206,7 @@ jean-marie
 jeanne
 jeannette
 jeannot
+jerome
 joceline
 joelle
 jolie
@@ -215,6 +218,7 @@ joséphine
 jourdain
 joël
 jules
+julie
 julien
 julienne
 juliette
@@ -334,6 +338,7 @@ pénélope
 rainier
 raoul
 raphaël
+raphaelle
 raymonde
 reine
 renaud
@@ -344,6 +349,8 @@ roch
 rochelle
 rodolphe
 rodrigue
+roger
+roland
 rolande
 romain
 romaine
@@ -367,6 +374,8 @@ serge
 sidonie
 simone
 solange
+sophie
+stephane
 stéphane
 stéphanie
 suzanne
@@ -399,8 +408,8 @@ valentine
 valère
 valérie
 valéry
-vespasien
 victoire
+victor
 victorine
 vienne
 vincent
@@ -409,6 +418,7 @@ virginie
 vivien
 vivienne
 véronique
+xavier
 yann
 yolande
 yseult
