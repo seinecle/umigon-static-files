@@ -204,6 +204,9 @@ constantly
 contain
 containing
 contains
+continue
+continues
+continuing
 core
 correct
 corresponding
@@ -644,6 +647,8 @@ obviously
 of
 off
 often
+oftentime
+oftentimes
 oh
 ok
 okay
