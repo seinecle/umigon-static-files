@@ -1,0 +1,57 @@
+# French job-domain stopwords — boilerplate in descriptions, NOT discriminating in titles
+# HR process verbs
+candidature
+postuler
+recrute
+recrutons
+recherchons
+recrutement
+rejoindre
+rejoignez
+integrer
+integrez
+souhaite
+souhaitez
+# Generic profile words
+profil
+competences
+qualifications
+aptitudes
+motive
+motivee
+# Generic job wrapper words
+poste
+offre
+emploi
+# Description boilerplate
+mission
+missions
+vos
+votre
+notre
+nos
+notamment
+conformement
+cadre
+permettre
+afin
+# Company filler
+entreprise
+societe
+groupe
+organisation
+structure
+equipe
+# HR admin
+remuneration
+salaire
+avantages
+mutuelle
+conge
+conges
+ticket
+tickets
+# Common filler
+etc
+differents
+differentes

@@ -207,6 +207,7 @@ honest	!isImmediatelyPrecededByANegation+++isPrecededByStrongWord	if (A && B) {1
 honorable	!isImmediatelyPrecededByANegation+++isPrecededByStrongWord	if (A && B) {11} else if (A == 'false') {12} else {10}	2
 honored	!isImmediatelyPrecededByANegation+++isPrecededByStrongWord	if (A && B) {11} else if (A == 'false') {12} else {10}	2
 hope	!isImmediatelyPrecededByANegation+++isPrecededByStrongWord	if (A && B) {11} else if (A == 'false') {12} else {10}	2
+hopelessly	isImmediatelyFollowedByPositivePriorAssociation+++isImmediatelyPrecededByPositivePriorAssociation	if (A || B) {11} else {10}	2
 hot	!isPrecededBySpecificTerm///weather+++!isFollowedBySpecificTerm///weather|warm|sweltering|day|degrees|bed|dog|take+++!isImmediatelyPrecededByANegation	if (A && B && C) {11} else if (A && B) {12} else {10}	3
 hottest	!isImmediatelyPrecededByANegation	11:12	3
 humble	!isImmediatelyPrecededByANegation+++isPrecededByStrongWord	if (A && B) {11} else if (A == 'false') {12} else {10}	2

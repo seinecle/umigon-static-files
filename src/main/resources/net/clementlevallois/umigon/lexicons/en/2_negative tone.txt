@@ -413,6 +413,7 @@ hmm		12		1
 hogwash		12		1
 hoped	isPrecededBySubjectiveTerm	12:10		1
 hopeless	!isImmediatelyPrecededByANegation	12:10		2
+hopelessly	isImmediatelyFollowedByNegativePriorAssociation	12:10
 horrendous		12		3
 horrible	!isImmediatelyPrecededByANegation	12:10		3
 horrific		12		3

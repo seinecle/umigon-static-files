@@ -1,10 +1,7 @@
-# Lexicons and localized texts for Umigon (sentiment analysis)
+# Umigon runtime resources
 
-I moved the static text files containing lexicons and localized texts, which are both used by Umigon, the sentiment analysis function.
+The [resource tree](src/main/resources/net/clementlevallois/umigon/) contains three collections. Edit sentiment expressions in [lexicons](src/main/resources/net/clementlevallois/umigon/lexicons/), language and domain word lists in [stopwords](src/main/resources/net/clementlevallois/umigon/stopwords/), and translated explanations in [explanation/i18n](src/main/resources/net/clementlevallois/umigon/explanation/i18n/).
 
-The reason for this move was to facilitate tests. When the files were containing as resource files in different Java apps, testing functions leveraging these files was kind of complex.
-As static files sitting outside apps, the difficulty is removed.
+Set `-Dumigon.static.files.dir` or `UMIGON_STATIC_FILES_DIR` to the directory containing `src/main/resources/`. The JVM property takes precedence. Lexicon and explanation readers open files under that source layout. The stopwords reader also recognizes `target/classes/` and an unpacked resource root.
 
-An additional expected bonus is that the apps become all the more light without these files. That should reduce their build time.
-
-Inconvenience: as static files I am not sure I can use the NetBeans properties editor to handle them. This editor is great to explore and work with localized texts so I'll see how it goes.
+Keep the data editable independently of the Java consumers. Set `UMIGON_STATIC_FILES_DIR` to this checkout and run `mvn -pl :umigon-explain -am clean test` in [umigon-family](https://github.com/seinecle/umigon-family). This exercises the rule through classification and rendering. For stopword lists, run `mvn clean test` in [umigon-stopwords](https://github.com/seinecle/umigon-stopwords).
